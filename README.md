@@ -41,7 +41,7 @@
 
 | 과정 | 내용 |
 | --- | --- |
-| **SK네트웍스 Family AI 캠프 34기**<br><sub>2026.06.16 – 2026.12.08 · 수료</sub> | LLM·RAG·에이전트 서비스 프로젝트 4회 수행 |
+| **SK네트웍스 Family AI 캠프 34기**<br><sub>2026.06 – 2026.12 · 수료</sub> | LLM·RAG·에이전트 서비스 프로젝트 4회 수행 |
 | **신한대학교**<br><sub>2020.02 – 2027.02 · 졸업 예정</sub> | 졸업작품 · [capstone_design](https://github.com/Seongho-haru/capstone_design) |
 
 ## 📜 Certifications
