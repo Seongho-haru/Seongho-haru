@@ -14,7 +14,7 @@
 ## 🙋 About Me
 
 - 🎯 **Focus**: Multi-Agent 설계 · Hybrid RAG · LLM 서비스 백엔드
-- 🛠️ **Way of Work**: 설계 문서 → TDD → CI 검증 → Docker 배포까지 직접 운영
+- 🔍 **Strength**: 검색 품질은 평가셋으로 수치화하고, 기능은 테스트로 검증한 뒤 반영
 - 🤖 **Agentic Dev**: Claude Code · Codex 등 코딩 에이전트를 병렬로 다루는 개발 워크플로
 
 ## 🧰 Tech Stack
