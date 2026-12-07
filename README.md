@@ -25,11 +25,12 @@
 | **⚾ KBO 직관 가이드 챗봇** | 경기·구장·예매 정보를 답하고 직관 코스를 추천하는 LLM 챗봇. LangGraph 멀티 에이전트와 하이브리드 RAG로 고도화<br><sub>Django · LangGraph · Qdrant · PostgreSQL · Next.js</sub><br><sub>SKN34 3·4차 프로젝트 · LLM 구조 · 백엔드&nbsp;· [3차](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-3rd-5Team)&nbsp;· [4차](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-4th-5Team)</sub> |
 | **📚 PBL 학습 플랫폼** | 강의를 읽으며 바로 문제를 풀고, 누구나 강의를 만들어 공유하는 문제 중심 학습 플랫폼<br><sub>Java 17 · Spring Boot 3.2 · PostgreSQL · Redis · Qdrant · MinIO · Judge0</sub><br><sub>팀장 · 백엔드 · AI 데이터 파이프라인&nbsp;· [Backend](https://github.com/Seongho-haru/PBL-backend)&nbsp;· [AI](https://github.com/Seongho-haru/PBL-Ai)</sub> |
 
-## 📑 Reports
+## 📑 Reports & Papers
 
-| 보고서 | PDF |
+| 보고서·논문 | 링크 |
 | --- | --- |
 | **STORYFORK 집필 AI 평가 v3**<br><sub>14쪽 · 검색·생성·파이프라인 단계별 평가</sub> | [한국어](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-FINAL-4TEAM/blob/main/docs/deliverables/STORYFORK-writing-ai-evaluation-v3.pdf) |
+| **LLM과 RAG를 활용한 ChatGPT 기반 학습 지원 플랫폼 구축**<br><sub>2024.11 · 2024년도 대한전자공학회 추계학술대회 · 공동 저자</sub> | [DBpia](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12036448) |
 
 ## 🧰 Tech Stack
 
