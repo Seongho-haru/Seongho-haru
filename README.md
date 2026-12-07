@@ -52,3 +52,10 @@
 | --- | --- |
 | **SK네트웍스 Family AI 캠프 34기** | LLM·RAG·에이전트 서비스 프로젝트 4회 수행 |
 | **신한대학교** | 졸업작품 · [capstone_design](https://github.com/Seongho-haru/capstone_design) |
+
+## 📜 Certifications
+
+| 취득 | 자격증 |
+| --- | --- |
+| 2026.09 | **정보처리기사** |
+| 2021.04 | **네트워크 관리사 2급** |
