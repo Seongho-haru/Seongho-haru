@@ -31,7 +31,7 @@
 | --- | --- |
 | **STORYFORK 집필 AI 평가 v3**<br><sub>14쪽 · 검색·생성·파이프라인 단계별 평가</sub> | [한국어](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-FINAL-4TEAM/blob/main/docs/deliverables/STORYFORK-writing-ai-evaluation-v3.pdf) |
 | **LLM과 RAG를 활용한 ChatGPT 기반 학습 지원 플랫폼 구축**<br><sub>2024.11 · 2024년도 대한전자공학회 추계학술대회 · 공동 저자</sub> | [DBpia](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12036448) |
-| <details><summary><b>CNN 기반 이미지 분류 모델 학습 및 성능 분석 보고서</b> · 2편</summary><br>• <a href="https://drive.google.com/file/d/1g6_45aAPXfeIElIDdM7EOzuNo3nfxIb6/view">CNN 학습 보고서 Ⅰ</a><br>• <a href="https://drive.google.com/file/d/1BVyhhTo6aJPWrDlYGoHMDwKdMMdnLyh9/view">CNN 학습 보고서 Ⅱ</a></details> | Drive · 펼쳐서 보기 |
+| <details><summary><b>CNN 기반 이미지 분류 모델 학습 및 성능 분석 보고서</b> · 2편</summary><br>• <a href="https://drive.google.com/file/d/1g6_45aAPXfeIElIDdM7EOzuNo3nfxIb6/view">딥러닝 학습을 위한 반자동 라벨링툴 개발 - 결과보고서</a><br>• <a href="https://drive.google.com/file/d/1BVyhhTo6aJPWrDlYGoHMDwKdMMdnLyh9/view">신한 과제연구 보고서(윤성호)</a></details> | Drive · 펼쳐서 보기 |
 
 ## 🧰 Tech Stack
 
