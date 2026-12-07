@@ -14,8 +14,8 @@
 ## 🙋 About Me
 
 - 🎯 **Focus**: Multi-Agent 설계 · Hybrid RAG · LLM 서비스 백엔드
-- 🔍 **Strength**: 검색 품질은 평가셋으로 수치화하고, 기능은 테스트로 검증한 뒤 반영
-- 🤖 **Agentic Dev**: Claude Code · Codex 등 코딩 에이전트를 병렬로 다루는 개발 워크플로
+- 🧪 **Test-Driven**: 설계를 먼저 정리하고 TDD로 구현한 뒤, 단위 · 통합 · 시스템 · E2E 테스트를 CI에서 검증하는 테스트 중심 개발
+- 🤖 **Agentic Dev**: 설계를 먼저 확정하고, 코딩 에이전트 오케스트레이션으로 작업을 나눠 병렬 개발
 
 ## 🧰 Tech Stack
 
