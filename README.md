@@ -41,7 +41,7 @@
 <summary><b>기타 프로젝트</b></summary>
 <br>
 
-- **📝 ChatGPT 기반 학습 지원 플랫폼 (Learn-IT)** · 2024.04 – 2024.12 — 강의 PDF를 OCR·LLM으로 전처리하고 RAG로 문제를 생성하는 학습 지원 플랫폼. AI 서버(Flask · Celery 비동기 PDF 전처리·문제 생성) 담당 · 대한전자공학회 논문<br><sub>Flask · Celery · CLOVA OCR · LangChain · Chroma&nbsp;· [AI 서버(microstone)](https://github.com/nyangdev/microstone)&nbsp;· [Backend](https://github.com/nyangdev/Learn-IT-Backend)</sub>
+- **📝 ChatGPT 기반 학습 지원 플랫폼 (Learn-IT)** · 2024.04 – 2024.12 — 강의 PDF를 OCR·LLM으로 전처리하고 RAG로 문제를 생성하는 학습 지원 플랫폼. OCR·LLM 데이터 전처리와 RAG 파이프라인 구축 담당 · 대한전자공학회 논문<br><sub>Flask · Celery · CLOVA OCR · LangChain · Chroma&nbsp;· [AI 서버(microstone)](https://github.com/nyangdev/microstone)&nbsp;· [Backend](https://github.com/nyangdev/Learn-IT-Backend)</sub>
 
 </details>
 
